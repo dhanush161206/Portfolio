@@ -1,5 +1,9 @@
 # Dhanush P. — AI/ML Engineer Portfolio
 
+🚀 Live Portfolio: Visit My Portfolio
+
+A personal portfolio showcasing my AI/ML projects, technical skills, experience, and achievements.
+
 Production-ready personal portfolio built with **React**, **Vite**, **Tailwind CSS**, and **Lucide React**.
 
 ## Local Development
