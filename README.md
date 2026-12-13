@@ -1,6 +1,6 @@
 # Dhanush P. — AI/ML Engineer Portfolio
 
-🚀 Live Portfolio: Visit My Portfolio
+🚀 Live Portfolio: https://dhanushportfolio-ivory.vercel.app/
 
 A personal portfolio showcasing my AI/ML projects, technical skills, experience, and achievements.
 
